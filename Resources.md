@@ -1,3 +1,3 @@
 Welcome to the Roommate-Rate wiki!
 
-Roommate pdf:![questionaire](https://imgur.com/a/1xuxXQn)
+Roommate pdf:![](https://i.imgur.com/91aUjtV.png)
