@@ -8,7 +8,7 @@ Zack: Anytime after 3 PM Monday, Wednesday. Anytime after 1:45 Tuesdays, Thursda
 Gavin: After 6 on Monday and Thursday, After 2 on Tuesday, Anytime on Wednesday Friday-Sunday although I leave town every other weekend
 
 
-Trevor:
+Trevor: After 7:00PM Tuesday and Thursday. After 3:00PM on Wednesday and after 1:00PM on Friday. I can work anytime on weekends.
 
 
 Gavin King:
