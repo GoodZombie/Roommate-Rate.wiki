@@ -26,7 +26,3 @@ Zack Goodwin:
 * Skills: PHP, Javascript, HTML, CSS, etc
 * Interest: Coding, Videogames, Reading
 
-
-Names, links, github, other dev profiles, 
-enneagram (and what it means for your DEV TEAM)
-skills, interests> 
