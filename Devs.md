@@ -5,9 +5,18 @@ processes: meetings in person or discord, communication through Discord or Group
 # schedules: 
 Zack: Anytime after 3 PM Monday, Wednesday. Anytime after 1:45 Tuesdays, Thursdays. Unavailable on weekends due to work but if I am I will notify you. 
 
-Gavin:
+Gavin: After 6 on Monday and Thursday, After 2 on Tuesday, Anytime on Wednesday Friday-Sunday although I leave town every other weekend
+
 
 Trevor:
+
+
+Gavin King:
+* enneagram 5w4 The Philosopher
+* 5w4's are curious, creative, and reserved in their behavior.
+* GitHub: https://github.com/Whitehawk2015
+* Skills: PHP, Javascript, HTML, CSS, etc
+* Interest: Coding, Videogames, Reading, Comedy, Music
 
 
 Zack Goodwin: 
