@@ -3,4 +3,4 @@ If you have ever had to find a roommate on a college campus then you have probab
 You also have probably been matched up with someone who was the exact opposite of how they rated themselves. Our idea is to create a web application that can be distributed to colleges so they can have students fill out a similar survey. The difference is our survey won’t be about yourself you will be rating your roommate. This will allow potential roommates to see a much more accurate representation of their options.
 ![Before and after process](https://i.imgur.com/yaoPB01.png)
 
-![](https://i.imgur.com/5au48vk.jpg)
+![Site possibilities](https://i.imgur.com/5au48vk.jpg)
