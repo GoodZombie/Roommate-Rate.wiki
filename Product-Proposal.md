@@ -1,0 +1,3 @@
+If you have ever had to find a roommate on a college campus then you have probably taken a little quiz like this: 
+![example questionaire](<blockquote class="imgur-embed-pub" lang="en" data-id="a/Kome0br" data-context="false" ><a href="//imgur.com/a/Kome0br"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+You also have probably been matched up with someone who was the exact opposite of how they rated themselves. Our idea is to create a web application which can be distributed to colleges so they can have students fill out a similar survey. The difference is our survey won’t be about yourself you will be rating your roommate. This will allow potential roommates to see a much more accurate representation of their options.
