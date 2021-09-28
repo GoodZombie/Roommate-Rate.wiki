@@ -1,4 +1,4 @@
-# team name: Team 1
+# team name: Roommate Raterz
 resources: Github, VSC, CodePen, Discord, Groupme
 processes: meetings in person or discord, communication through Discord or Groupme
 
