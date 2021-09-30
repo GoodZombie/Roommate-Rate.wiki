@@ -1,8 +1,31 @@
 # A simple problem with a simple solution: Rating your roommate!
-If you have ever had to find a roommate on a college campus then you have probably taken a little quiz like this: 
-/
+If you have ever had to find a roommate on UNA's campus then you have probably taken a little quiz like this: 
+<br/>
+<br/>
 ![example questionaire](https://i.imgur.com/HaNiHMa.png)
-You also have probably been matched up with someone who was the exact opposite of how they rated themselves. Our idea is to create a web application that can be distributed to colleges so they can have students fill out a similar survey. The difference is our survey won’t be about yourself, you will be rating your roommate. This will allow potential roommates to see a much more accurate representation of their options.
+<br/>
+<br/>
+You also have probably been matched up with someone who was the exact opposite of how they rated themselves. Our idea is to create a web application that can be distributed to UNA (other colleges in the future) so they can have students fill out a similar survey. The difference is our survey won’t be about yourself, you will be rating your roommate. This will allow potential roommates to see a much more accurate representation of their options.
+<br/>
+
+# Our Background and Inspirations 
+While this isn't the most original idea allowing people to rate each other, these ratings will have an impact. 
+Other apps such as eBay, Amazon, or Uber have given people the ability to rate and allow others to see what they believe.   
+<br/>
+<br/>
+#  Our Flowchart 
 ![Before and after process](https://i.imgur.com/yaoPB01.png)
-/
+<br/>
+<br/>
+# Process 
+The ways campuses find roommates as of now are dated. They send out a survey with no way to back up if it's the truth. Anyone can say they are the "cleanest, kindest, most wonderful" roommates on earth but the only ones who know are the Ex-Roommates. 
+Our way isn't only just a self-taken survey because along with it is an exit survey after that semester. If someone were to say they were flawless, that would be checked right at the end. A value system will go up or down depending on the rating input that semester. 
+<br/>
+<br/>
+# Our Approach: How this is possible?!
+
+
+<br/>
+<br/>
+# End Result 
 ![Site possibilities](https://i.imgur.com/5au48vk.jpg)
