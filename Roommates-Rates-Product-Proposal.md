@@ -30,10 +30,12 @@ Our way isn't only just a self-taken survey because along with it is an exit sur
 ## End Result 
 <br/>
 
-## Resources 
+## Resources
+
+This is a link to our current and future resources.
+ 
 <br/>
 
 [Sites and PDFs](https://github.com/GoodZombie/Roommate-Rate/wiki/Resources)
 
 <br/>
-![Site possibilities](https://i.imgur.com/A7IWXIw.jpg)
