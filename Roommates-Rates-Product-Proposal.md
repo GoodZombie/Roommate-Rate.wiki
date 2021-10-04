@@ -9,11 +9,11 @@ You also have probably been matched up with someone who was the exact opposite o
 <br/>
 
 ## Our Background and Inspirations 
-While this isn't the most original idea allowing people to rate each other, these ratings will have an impact. 
-Other apps such as eBay, Amazon, or Uber have given people the ability to rate and allow others to see what they believe.   
+Our background is we are computing majors of varying skills and abilities.  
+Honestly, the inspiration for this app was Gavin. He explained how he felt about his roommate and that he was just about the opposite of what the survey he filled out said. He then went on to elaborate on a better survey system that could possibly give a more accurate rating. 
 <br/>
 <br/>
-##  Our Flowchart 
+##  Flowchart 
 ![Before and after process](https://i.imgur.com/yaoPB01.png)
 <br/>
 <br/>
