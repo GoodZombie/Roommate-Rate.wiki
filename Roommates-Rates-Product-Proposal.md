@@ -19,20 +19,26 @@ Other apps such as eBay, Amazon, or Uber have given people the ability to rate a
 <br/>
 ## Process 
 The ways campuses find roommates as of now are dated. They send out a survey with no way to back up if it's the truth. Anyone can say they are the "cleanest, kindest, most wonderful" roommates on earth but the only ones who know are the Ex-Roommates. 
-Our way isn't only just a self-taken survey because along with it is an exit survey after that semester. If someone were to say they were flawless, that would be checked right at the end. A value system will go up or down depending on the rating input that semester. 
+Our way isn't only just a self-taken survey because along with it is an exit survey after that semester. If someone were to say they were flawless, that would be fact-checked when the semester was over. A value system will go up or down depending on the rating input that semester. 
 <br/>
 <br/>
 ## Our Approach: How this is possible?!
+<br/>
+<br/>
+
+Our plan is to have the user complete an initial survey of how they view themselves. After that semester, the user and their roommate will be asked to fill out an exit survey that will be emailed to them about each other. This can be accomplished by building a site through HTML, Javascript, and a server to host through. They can create an account that will allow them to find their ideal roommate.   
 
 <br/>
 <br/>
 
 ## End Result 
+The end goal is to allow students to find a better roommate and give honest reviews and have those who are inconsiderate more likely to land with themselves. 
+<br/>
 <br/>
 
 ## Resources
 
-This is a link to our current and future resources.
+link to our current and future resources.
  
 <br/>
 
