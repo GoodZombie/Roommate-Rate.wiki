@@ -1,4 +1,10 @@
 # A problem with a solution: Rating your roommate!
+<br/>
+<br/>
+## User Story
+As a UNA Student Resident, I want an accurate roommate survey so that I don't get stuck with a slob. 
+<br/>
+<br/>
 If you have ever had to find a roommate on UNA's campus then you have probably taken a little quiz like this: 
 <br/>
 <br/>
@@ -9,8 +15,7 @@ You also have probably been matched up with someone who was the exact opposite o
 <br/>
 
 ## Our Background and Inspirations 
-Our background is we are computing majors of varying skills and abilities.  
-Honestly, the inspiration for this app was Gavin. He explained how he felt about his roommate and that he was just about the opposite of what the survey he filled out said. He then went on to elaborate on a better survey system that could possibly give a more accurate rating. We found a similar site (https://www.ratemyroommate.io/) but this applications main focus seems to be on comparing colleges rather than on comparing roommates. It also keeps the results of your survey private which is counter to our objectives with this application. We also found this:https://rateyourroommate.herokuapp.com/ but once you get behind the login page it is just a blogging website.
+Our background is we are computing majors of varying skills and abilities. We found a similar site (https://www.ratemyroommate.io/) but this application's main focus seems to be on comparing colleges rather than on comparing roommates. It also keeps the results of your survey private which is counter to our objectives with this application. We also found this:https://rateyourroommate.herokuapp.com/ but once you get behind the login page it is just a blogging website.
 <br/>
  
 <br/>
