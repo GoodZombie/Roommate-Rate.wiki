@@ -15,7 +15,7 @@ You also have probably been matched up with someone who was the exact opposite o
 <br/>
 
 ## Our Background and Inspirations 
-Our background is we are computing majors of varying skills and abilities. We found a similar site (https://www.ratemyroommate.io/) but this application's main focus seems to be on comparing colleges rather than on comparing roommates. It also keeps the results of your survey private which is counter to our objectives with this application. We also found this:https://rateyourroommate.herokuapp.com/ but once you get behind the login page it is just a blogging website. The last one we found was :https://my.roommates.com/ which is a glorified dating app in which the focus is on a tinder like application.
+Our background is we are computing majors of varying skills and abilities. We found a similar site (https://www.ratemyroommate.io/) but this application's main focus seems to be on comparing colleges rather than on comparing roommates. It also keeps the results of your survey private which is counter to our objectives with this application. We also found this:https://rateyourroommate.herokuapp.com/ but once you get behind the login page it is just a blogging website. The last one we found was:https://my.roommates.com/ which is a glorified dating app in which the focus is on a tinder-like application.
 <br/>
  
 <br/>
@@ -25,15 +25,19 @@ Our background is we are computing majors of varying skills and abilities. We fo
 <br/>
 <br/>
 ## Process 
-The ways campuses find roommates as of now are dated. They send out a survey with no way to back up if it's the truth. Anyone can say they are the "cleanest, kindest, most wonderful" roommates on earth but the only ones who know are the Ex-Roommates. 
-Our way isn't only just a self-taken survey because along with it is an exit survey after that semester. If someone were to say they were flawless, that would be fact-checked when the semester was over. A value system will go up or down depending on the rating input that semester. 
+* The ways campuses find roommates as of now are dated. They send out a survey with no way to back up if it's the truth. Anyone can say they are the "cleanest, kindest, most wonderful" roommates on earth but the only ones who know are the Ex-Roommates. 
+
+* Our way isn't only just a self-taken survey because along with it is an exit survey after that semester. If someone were to say they were flawless, that would be fact-checked when the semester was over. A value system will go up or down depending on the rating input that semester. 
 <br/>
 <br/>
-## Our Approach: How this is possible?!
+## * Our Approach: How this is possible?!
 <br/>
 <br/>
 
-Our plan is to have the user complete an initial survey of how they view themselves. After that semester, the user and their roommate will be asked to fill out an exit survey that will be emailed to them about each other. This can be accomplished by building a site through HTML, Javascript, and a server to host through. They can create an account that will allow them to find their ideal roommate.   
+* Our plan is to have the user complete an initial survey of how they view themselves. 
+* After that semester, the user and their roommate will be asked to fill out an exit survey that will be emailed to them about each other. 
+* This can be accomplished by building a site through HTML, Javascript, and a server to host through. 
+* They can create an account that will allow them to find their ideal roommate.   
 
 <br/>
 <br/>
