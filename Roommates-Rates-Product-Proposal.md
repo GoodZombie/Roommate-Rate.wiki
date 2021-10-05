@@ -2,6 +2,8 @@
 <br/>
 <br/>
 ## User Story
+<br/>
+<br/>
 As a UNA Student Resident, <br/>
 I want an accurate roommate survey <br/>
 so that I don't get stuck with a slob. <br/>
@@ -32,7 +34,7 @@ Our background is we are computing majors of varying skills and abilities. We fo
 * Our way isn't only just a self-taken survey because along with it is an exit survey after that semester. If someone were to say they were flawless, that would be fact-checked when the semester was over. A value system will go up or down depending on the rating input that semester. 
 <br/>
 <br/>
-## * Our Approach: How this is possible?!
+## Our Approach: How this is possible?!
 <br/>
 <br/>
 
