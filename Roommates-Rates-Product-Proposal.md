@@ -28,7 +28,7 @@ You also have probably been matched up with someone who was the exact opposite o
  
 <br/>
 <br/>
-**Flowchart 🤓 ![Before and after process](https://i.imgur.com/yaoPB01.png)**
+** Flowchart 🤓 ![Before and after process](https://i.imgur.com/yaoPB01.png) **
 <br/>
 <br/>
 ## Process 
