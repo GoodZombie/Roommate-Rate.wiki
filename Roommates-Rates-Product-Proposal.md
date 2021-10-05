@@ -1,4 +1,4 @@
-# A simple problem with a simple solution: Rating your roommate!
+# A problem with a solution: Rating your roommate!
 If you have ever had to find a roommate on UNA's campus then you have probably taken a little quiz like this: 
 <br/>
 <br/>
