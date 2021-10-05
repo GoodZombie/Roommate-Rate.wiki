@@ -23,7 +23,7 @@ You also have probably been matched up with someone who was the exact opposite o
 ## Our Background and Inspirations 
 * We found a similar site (https://www.ratemyroommate.io/) but this application's main focus seems to be on comparing colleges rather than on comparing roommates. It also keeps the results of your survey private which is counter to our objectives with this application.
 <br/>
-* We also found this:https://rateyourroommate.herokuapp.com/ but once you get behind the login page it is just a blogging website. The last one we found was:https://my.roommates.com/ which is a glorified dating app in which the focus is on a tinder-like application.
+* We also found this website:https://rateyourroommate.herokuapp.com/ but once you get behind the login page it is just a blogging website. The last one we found was:https://my.roommates.com/ which is a glorified dating app in which the focus is on a tinder-like application. 😍😘 
 <br/>
  
 <br/>
