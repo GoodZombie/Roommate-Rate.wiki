@@ -1,9 +1,9 @@
 # A problem with a solution: Rating your roommate!
 <br/>
 <br/>
+
 ## User Story
-<br/>
-<br/>
+ 
 As a UNA Student Resident, <br/>
 I want an accurate roommate survey <br/>
 so that I don't get stuck with a slob. <br/>
@@ -21,14 +21,19 @@ You also have probably been matched up with someone who was the exact opposite o
 <br/>
 
 ## Our Background and Inspirations 
-* We found a similar site (https://www.ratemyroommate.io/) but this application's main focus seems to be on comparing colleges rather than on comparing roommates. It also keeps the results of your survey private which is counter to our objectives with this application.
+ * We found a similar site (https://www.ratemyroommate.io/) but this application's main focus seems to be on comparing colleges rather than on comparing roommates. It also keeps the results of your survey private which is counter to our objectives with this application.
 <br/>
-* We also found this website:https://rateyourroommate.herokuapp.com/ but once you get behind the login page it is just a blogging website. The last one we found was:https://my.roommates.com/ which is a glorified dating app in which the focus is on a tinder-like application. 😍😘 
+
+ * We also found this website:https://rateyourroommate.herokuapp.com/ but once you get behind the login page it is just a blogging website. The last one we found was:https://my.roommates.com/ which is a glorified dating app in which the focus is on a tinder-like application. 😍😘 
 <br/>
  
 <br/>
 <br/>
-** Flowchart 🤓 ![Before and after process](https://i.imgur.com/yaoPB01.png) **
+
+**Flowchart 🤓:**
+ 
+![Before and after process](https://i.imgur.com/yaoPB01.png)
+
 <br/>
 <br/>
 ## Process 
@@ -37,9 +42,8 @@ You also have probably been matched up with someone who was the exact opposite o
 * Our way isn't only just a self-taken survey because along with it is an exit survey after that semester. If someone were to say they were flawless, that would be fact-checked when the semester was over. A value system will go up or down depending on the rating input that semester. 
 <br/>
 <br/>
+
 ## Our Approach: How this is possible?!
-<br/>
-<br/>
 
 * Our plan is to have the user complete an initial survey of how they view themselves. 
 * After that semester, the user and their roommate will be asked to fill out an exit survey that will be emailed to them about each other. 
