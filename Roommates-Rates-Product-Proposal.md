@@ -12,7 +12,9 @@ so that I don't get stuck with a slob. <br/>
 If you have ever had to find a roommate on UNA's campus then you have probably taken a little quiz like this: 
 <br/>
 <br/>
+
 ![example questionaire](https://i.imgur.com/HaNiHMa.png)
+
 <br/>
 <br/>
 You also have probably been matched up with someone who was the exact opposite of how they rated themselves. Our idea is to create a web application that can be distributed to UNA (other colleges in the future) so they can have students fill out a similar survey. The difference is our survey won’t be about yourself, you will be rating your roommate. This will allow potential roommates to see a far more accurate representation of their options.
