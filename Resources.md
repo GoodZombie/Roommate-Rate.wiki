@@ -8,6 +8,6 @@ Websites to borrow from:
 
 https://www.ratemyroommate.io/
 
-https://rateyourroommate.herokuapp.com/
+~~https://rateyourroommate.herokuapp.com/~~ Just a blog site
 
 https://www.roommates.com/
