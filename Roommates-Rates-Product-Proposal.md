@@ -2,7 +2,9 @@
 <br/>
 <br/>
 ## User Story
-As a UNA Student Resident, I want an accurate roommate survey so that I don't get stuck with a slob. 
+As a UNA Student Resident, 
+I want an accurate roommate survey 
+so that I don't get stuck with a slob. 
 <br/>
 <br/>
 If you have ever had to find a roommate on UNA's campus then you have probably taken a little quiz like this: 
