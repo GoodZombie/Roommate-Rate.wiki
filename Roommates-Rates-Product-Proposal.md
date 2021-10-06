@@ -36,10 +36,13 @@ You also have probably been matched up with someone who was the exact opposite o
 
 <br/>
 <br/>
-## Process 
+
+## Process
+ 
 * The ways campuses find roommates as of now are dated. They send out a survey with no way to back up if it's the truth. Anyone can say they are the "cleanest, kindest, most wonderful" roommates on earth but the only ones who know are the Ex-Roommates. 
 
 * Our way isn't only just a self-taken survey because along with it is an exit survey after that semester. If someone were to say they were flawless, that would be fact-checked when the semester was over. A value system will go up or down depending on the rating input that semester. 
+
 <br/>
 <br/>
 
@@ -54,7 +57,7 @@ You also have probably been matched up with someone who was the exact opposite o
 <br/>
 
 ## End Result 
-The end goal is to allow students to find a better roommate and give honest reviews and have those who are inconsiderate more likely to land with themselves. 
+The end goal is to allow students to find a better roommate and give honest reviews and have those who are inconsiderate more likely to land with themselves. 🎤 ⬇️ 
 <br/>
 <br/>
 
